@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Create your AVORA account and discover luxury fashion.">
+
+    <title>Create Account | AVORA</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+
+<body class="signup-page">
+
+    <!-- WELCOME ANIMATION -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-content">
+            <h1>AVORA</h1>
+            <p>Welcome to the World of Luxury</p>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">AVORA</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="men.html">Men</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="wishlist.html" aria-label="Wishlist">♡</a>
+                <a href="cart.html" aria-label="Shopping cart">🛍</a>
+                <a href="login.html" aria-label="Login">👤</a>
+
+                <button id="themeToggle" aria-label="Toggle theme">
+                    ◐
+                </button>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- SIGNUP SECTION -->
+        <section class="auth-section">
+
+            <div class="auth-background">
+
+                <div class="auth-container">
+
+                    <!-- BRAND -->
+                    <div class="auth-brand">
+
+                        <h1>AVORA</h1>
+
+                        <p>THE ART OF LUXURY FASHION</p>
+
+                    </div>
+
+                    <!-- SIGNUP FORM -->
+                    <div class="auth-form-container">
+
+                        <div class="auth-heading">
+
+                            <p>JOIN THE AVORA WORLD</p>
+
+                            <h2>Create Your Account</h2>
+
+                            <span>
+                                Become a part of our exclusive fashion journey.
+                            </span>
+
+                        </div>
+
+                        <form id="signupForm" class="auth-form">
+
+                            <!-- FULL NAME -->
+                            <div class="form-group">
+
+                                <label for="signupName">Full Name *</label>
+
+                                <input
+                                    type="text"
+                                    id="signupName"
+                                    name="fullName"
+                                    placeholder="Enter your full name"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="form-group">
+
+                                <label for="signupEmail">Email Address *</label>
+
+                                <input
+                                    type="email"
+                                    id="signupEmail"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                            </div>
+
+                            <!-- PHONE -->
+                            <div class="form-group">
+
+                                <label for="signupPhone">Phone Number *</label>
+
+                                <input
+                                    type="tel"
+                                    id="signupPhone"
+                                    name="phone"
+                                    placeholder="Enter 10-digit phone number"
+                                    autocomplete="tel"
+                                    pattern="[0-9]{10}"
+                                    maxlength="10"
+                                    required
+                                >
+
+                            </div>
+
+                            <!-- PASSWORD -->
+                            <div class="form-group">
+
+                                <label for="signupPassword">Create Password *</label>
+
+                                <div class="password-input">
+
+                                    <input
+                                        type="password"
+                                        id="signupPassword"
+                                        name="password"
+                                        placeholder="Create a password"
+                                        autocomplete="new-password"
+                                        minlength="8"
+                                        required
+                                    >
+
+                                    <button
+                                        type="button"
+                                        class="toggle-password"
+                                        id="toggleSignupPassword"
+                                        aria-label="Show password"
+                                    >
+                                        Show
+                                    </button>
+
+                                </div>
+
+                                <small>
+                                    Use at least 8 characters.
+                                </small>
+
+                            </div>
+
+                            <!-- CONFIRM PASSWORD -->
+                            <div class="form-group">
+
+                                <label for="confirmPassword">
+                                    Confirm Password *
+                                </label>
+
+                                <div class="password-input">
+
+                                    <input
+                                        type="password"
+                                        id="confirmPassword"
+                                        name="confirmPassword"
+                                        placeholder="Confirm your password"
+                                        autocomplete="new-password"
+                                        minlength="8"
+                                        required
+                                    >
+
+                                    <button
+                                        type="button"
+                                        class="toggle-password"
+                                        id="toggleConfirmPassword"
+                                        aria-label="Show password"
+                                    >
+                                        Show
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <!-- TERMS -->
+                            <div class="signup-terms">
+
+                                <label>
+
+                                    <input
+                                        type="checkbox"
+                                        id="signupTerms"
+                                        required
+                                    >
+
+                                    <span>
+                                        I agree to the Terms & Conditions
+                                        and Privacy Policy.
+                                    </span>
+
+                                </label>
+
+                            </div>
+
+                            <!-- CREATE ACCOUNT BUTTON -->
+                            <button type="submit" class="auth-submit-btn">
+                                CREATE ACCOUNT
+                            </button>
+
+                            <p
+                                class="auth-message"
+                                id="signupMessage"
+                                aria-live="polite"
+                            ></p>
+
+                        </form>
+
+                        <!-- LOGIN LINK -->
+                        <div class="auth-switch">
+
+                            <p>
+                                Already have an account?
+                                <a href="login.html">Login Here</a>
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>AVORA</h2>
+                <p>Luxury Fashion – Women's & Men's Collection</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="../index.html">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="lookbook.html">Lookbook</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Customer Care</h3>
+                <a href="contact.html">Contact Us</a>
+                <a href="size-guide.html">Size Guide</a>
+                <a href="orders.html">My Orders</a>
+                <a href="account.html">My Account</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Follow AVORA</h3>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 AVORA. All Rights Reserved.</p>
+
+            <p>Designed & Developed by Nikita</p>
+
+        </div>
+
+    </footer>
+
+    <!-- THANK YOU POPUP -->
+    <div class="thank-you-popup" id="thankYouPopup">
+
+        <div class="thank-you-content">
+
+            <button id="closeThankYou" aria-label="Close popup">×</button>
+
+            <h2>Thank You for Exploring AVORA</h2>
+
+            <p>Experience the beauty of luxury fashion.</p>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/wishlist.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

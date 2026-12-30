@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Review your selected luxury fashion products in your AVORA shopping cart.">
+
+    <title>Shopping Cart | AVORA</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+
+<body class="cart-page">
+
+    <!-- WELCOME ANIMATION -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-content">
+            <h1>AVORA</h1>
+            <p>Welcome to the World of Luxury</p>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">AVORA</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="men.html">Men</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="wishlist.html" aria-label="Wishlist">♡</a>
+                <a href="cart.html" aria-label="Shopping cart">🛍</a>
+                <a href="login.html" aria-label="Login">👤</a>
+
+                <button id="themeToggle" aria-label="Toggle theme">
+                    ◐
+                </button>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- CART BREADCRUMB -->
+        <section class="breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <span>Shopping Cart</span>
+        </section>
+
+        <!-- CART HERO -->
+        <section class="cart-hero">
+
+            <p>YOUR LUXURY SELECTION</p>
+
+            <h1>Shopping Cart</h1>
+
+            <span>Every detail matters. Review your selected pieces.</span>
+
+        </section>
+
+        <!-- SHOPPING CART SECTION -->
+        <section class="shopping-cart-section">
+
+            <div class="cart-container">
+
+                <!-- CART PRODUCTS -->
+                <div class="cart-products-area">
+
+                    <div class="cart-heading">
+                        <h2>Your Selected Items</h2>
+                        <span id="cartItemCount">0 Items</span>
+                    </div>
+
+                    <!-- CART ITEMS WILL BE DISPLAYED HERE -->
+                    <div class="cart-items" id="cartItems">
+
+                        <div class="empty-cart" id="emptyCart">
+
+                            <div class="empty-cart-icon">🛍</div>
+
+                            <h2>Your Cart is Empty</h2>
+
+                            <p>
+                                Your next favourite fashion piece is waiting
+                                for you.
+                            </p>
+
+                            <a href="women.html" class="continue-shopping-btn">
+                                EXPLORE COLLECTION
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="cart-bottom-actions">
+
+                        <a href="women.html">
+                            ← Continue Shopping
+                        </a>
+
+                        <button id="clearCart">
+                            Clear Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- ORDER SUMMARY -->
+                <aside class="cart-summary">
+
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cartSubtotal">₹0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="cartShipping">₹0</span>
+                    </div>
+
+                    <!-- COUPON -->
+                    <div class="coupon-section">
+
+                        <h3>Have a Coupon?</h3>
+
+                        <div class="coupon-input-area">
+
+                            <input
+                                type="text"
+                                id="couponCode"
+                                placeholder="Enter coupon code"
+                            >
+
+                            <button id="applyCoupon">
+                                APPLY
+                            </button>
+
+                        </div>
+
+                        <p id="couponMessage" aria-live="polite"></p>
+
+                    </div>
+
+                    <div class="summary-row discount-row">
+                        <span>Discount</span>
+                        <span id="cartDiscount">₹0</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Total Amount</span>
+                        <span id="cartTotal">₹0</span>
+                    </div>
+
+                    <a href="checkout.html" class="checkout-btn" id="checkoutButton">
+                        PROCEED TO CHECKOUT
+                    </a>
+
+                    <div class="secure-shopping">
+
+                        <span>🔒</span>
+
+                        <p>
+                            Secure Shopping<br>
+                            Your shopping experience matters to us.
+                        </p>
+
+                    </div>
+
+                    <div class="payment-methods">
+
+                        <h3>Payment Options</h3>
+
+                        <p>UPI · Debit/Credit Card · Net Banking · COD</p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+        <!-- SHOPPING BENEFITS -->
+        <section class="shopping-benefits">
+
+            <div class="benefit-item">
+                <span>✦</span>
+                <h3>Premium Quality</h3>
+                <p>Thoughtfully selected fashion.</p>
+            </div>
+
+            <div class="benefit-item">
+                <span>◇</span>
+                <h3>Secure Checkout</h3>
+                <p>A secure checkout experience.</p>
+            </div>
+
+            <div class="benefit-item">
+                <span>♡</span>
+                <h3>Luxury Experience</h3>
+                <p>Style that feels special.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>AVORA</h2>
+                <p>Luxury Fashion – Women's & Men's Collection</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="../index.html">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="lookbook.html">Lookbook</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Customer Care</h3>
+                <a href="contact.html">Contact Us</a>
+                <a href="size-guide.html">Size Guide</a>
+                <a href="orders.html">My Orders</a>
+                <a href="account.html">My Account</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Follow AVORA</h3>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 AVORA. All Rights Reserved.</p>
+
+            <p>Designed & Developed by Nikita</p>
+
+        </div>
+
+    </footer>
+
+    <!-- THANK YOU POPUP -->
+    <div class="thank-you-popup" id="thankYouPopup">
+
+        <div class="thank-you-content">
+
+            <button id="closeThankYou" aria-label="Close popup">×</button>
+
+            <h2>Thank You for Exploring AVORA</h2>
+
+            <p>Experience the beauty of luxury fashion.</p>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/wishlist.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+
+/* =====================================
+   AVORA - LUXURY ANIMATIONS
+===================================== */
+
+/* FADE IN */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* FADE UP */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FADE DOWN */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FADE LEFT */
+@keyframes fadeLeft {
+    from {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* FADE RIGHT */
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(-35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ZOOM IN */
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* GOLD SHIMMER */
+@keyframes goldShimmer {
+    0% {
+        background-position: -200% center;
+    }
+    100% {
+        background-position: 200% center;
+    }
+}
+
+/* WELCOME LOGO */
+.welcome-screen h1 {
+    animation: zoomIn 1.2s ease both;
+    background: linear-gradient(
+        90deg,
+        #98743A,
+        #F3D99B,
+        #C6A15B,
+        #F3D99B
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation:
+        zoomIn 1.2s ease both,
+        goldShimmer 4s linear infinite;
+}
+
+.welcome-screen p {
+    animation: fadeUp 1.2s ease 0.5s both;
+}
+
+/* PAGE LOAD */
+body {
+    animation: fadeIn 0.8s ease both;
+}
+
+/* NAVBAR */
+.nav-links a {
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    width: 0;
+    height: 1px;
+    background: #C6A15B;
+    transition: all 0.4s ease;
+    transform: translateX(-50%);
+}
+
+.nav-links a:hover::after {
+    width: 65%;
+}
+
+/* BUTTON HOVER */
+.btn-primary,
+.btn-secondary {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(198, 161, 91, 0.2);
+}
+
+/* PRODUCT HOVER */
+.product-card img {
+    transition: transform 0.7s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.06);
+}
+
+/* PRODUCT TEXT */
+.product-info h3 {
+    transition: color 0.3s ease;
+}
+
+.product-card:hover .product-info h3 {
+    color: #98743A;
+}
+
+/* SECTION REVEAL */
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* IMAGE HOVER */
+.image-hover {
+    overflow: hidden;
+}
+
+.image-hover img {
+    transition: transform 0.7s ease;
+}
+
+.image-hover:hover img {
+    transform: scale(1.08);
+}
+
+/* FOOTER LINKS */
+.site-footer a {
+    transition: color 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: #C6A15B;
+}
+
+/* POPUP ANIMATION */
+.thank-you-popup.show {
+    animation: fadeUp 0.5s ease both;
+}
+
+/* REDUCE MOTION FOR ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

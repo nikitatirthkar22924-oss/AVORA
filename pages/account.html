@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Manage your AVORA customer account, profile, orders and wishlist.">
+
+    <title>My Account | AVORA</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+
+<body class="account-page">
+
+    <!-- WELCOME ANIMATION -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-content">
+            <h1>AVORA</h1>
+            <p>Welcome to the World of Luxury</p>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">AVORA</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="men.html">Men</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="wishlist.html" aria-label="Wishlist">♡</a>
+                <a href="cart.html" aria-label="Shopping cart">🛍</a>
+                <a href="account.html" aria-label="My Account">👤</a>
+
+                <button id="themeToggle" aria-label="Toggle theme">
+                    ◐
+                </button>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- BREADCRUMB -->
+        <section class="breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <span>My Account</span>
+        </section>
+
+        <!-- ACCOUNT HERO -->
+        <section class="account-hero">
+
+            <p>YOUR PERSONAL SPACE</p>
+
+            <h1>My Account</h1>
+
+            <span>Manage your profile and shopping experience.</span>
+
+        </section>
+
+        <!-- ACCOUNT DASHBOARD -->
+        <section class="account-section">
+
+            <div class="account-container">
+
+                <!-- ACCOUNT SIDEBAR -->
+                <aside class="account-sidebar">
+
+                    <div class="account-profile">
+
+                        <div class="profile-avatar" id="profileAvatar">
+                            👤
+                        </div>
+
+                        <h2 id="accountUserName">Welcome, Customer</h2>
+
+                        <p id="accountUserEmail">Your AVORA account</p>
+
+                    </div>
+
+                    <nav class="account-menu">
+
+                        <a href="#dashboard" class="account-menu-link active">
+                            <span>⌂</span>
+                            Dashboard
+                        </a>
+
+                        <a href="#profile" class="account-menu-link">
+                            <span>♙</span>
+                            My Profile
+                        </a>
+
+                        <a href="orders.html" class="account-menu-link">
+                            <span>▤</span>
+                            My Orders
+                        </a>
+
+                        <a href="wishlist.html" class="account-menu-link">
+                            <span>♡</span>
+                            My Wishlist
+                        </a>
+
+                        <a href="cart.html" class="account-menu-link">
+                            <span>🛍</span>
+                            Shopping Cart
+                        </a>
+
+                        <a href="#addresses" class="account-menu-link">
+                            <span>⌖</span>
+                            My Addresses
+                        </a>
+
+                        <a href="#settings" class="account-menu-link">
+                            <span>⚙</span>
+                            Account Settings
+                        </a>
+
+                        <button type="button" id="logoutButton" class="logout-button">
+                            <span>↪</span>
+                            Logout
+                        </button>
+
+                    </nav>
+
+                </aside>
+
+                <!-- ACCOUNT MAIN CONTENT -->
+                <div class="account-main">
+
+                    <!-- DASHBOARD -->
+                    <section class="account-card" id="dashboard">
+
+                        <div class="account-section-heading">
+
+                            <div>
+                                <p>OVERVIEW</p>
+                                <h2>Welcome to AVORA</h2>
+                            </div>
+
+                        </div>
+
+                        <p class="account-welcome-text">
+                            Your personal space to manage your fashion
+                            selections, orders and account information.
+                        </p>
+
+                        <div class="account-stats">
+
+                            <div class="account-stat-card">
+                                <span>▤</span>
+                                <h3 id="totalOrders">0</h3>
+                                <p>Total Orders</p>
+                            </div>
+
+                            <div class="account-stat-card">
+                                <span>♡</span>
+                                <h3 id="totalWishlist">0</h3>
+                                <p>Wishlist Items</p>
+                            </div>
+
+                            <div class="account-stat-card">
+                                <span>🛍</span>
+                                <h3 id="totalCartItems">0</h3>
+                                <p>Cart Items</p>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <!-- PROFILE -->
+                    <section class="account-card" id="profile">
+
+                        <div class="account-section-heading">
+
+                            <div>
+                                <p>PERSONAL DETAILS</p>
+                                <h2>My Profile</h2>
+                            </div>
+
+                        </div>
+
+                        <form id="profileForm" class="account-form">
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="profileName">Full Name</label>
+
+                                    <input
+                                        type="text"
+                                        id="profileName"
+                                        name="fullName"
+                                        placeholder="Your full name"
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="profileEmail">Email Address</label>
+
+                                    <input
+                                        type="email"
+                                        id="profileEmail"
+                                        name="email"
+                                        placeholder="Your email address"
+                                    >
+                                </div>
+
+                            </div>
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="profilePhone">Phone Number</label>
+
+                                    <input
+                                        type="tel"
+                                        id="profilePhone"
+                                        name="phone"
+                                        placeholder="Your phone number"
+                                        maxlength="10"
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="profileGender">Gender</label>
+
+                                    <select id="profileGender" name="gender">
+                                        <option value="">Select</option>
+                                        <option value="Female">Female</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Other">Other</option>
+                                        <option value="Prefer not to say">
+                                            Prefer not to say
+                                        </option>
+                                    </select>
+                                </div>
+
+                            </div>
+
+                            <button type="submit" class="save-profile-btn">
+                                SAVE PROFILE
+                            </button>
+
+                            <p id="profileMessage" aria-live="polite"></p>
+
+                        </form>
+
+                    </section>
+
+                    <!-- ADDRESSES -->
+                    <section class="account-card" id="addresses">
+
+                        <div class="account-section-heading">
+
+                            <div>
+                                <p>DELIVERY INFORMATION</p>
+                                <h2>My Addresses</h2>
+                            </div>
+
+                            <button type="button" id="addAddressButton">
+                                + Add Address
+                            </button>
+
+                        </div>
+
+                        <div id="savedAddresses" class="saved-addresses">
+
+                            <div class="empty-account-state">
+                                <span>⌖</span>
+                                <h3>No Saved Addresses</h3>
+                                <p>
+                                    Your saved delivery addresses will appear here.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <form id="addressForm" class="account-form" hidden>
+
+                            <div class="form-group">
+                                <label for="addressName">Address Label</label>
+                                <input
+                                    type="text"
+                                    id="addressName"
+                                    placeholder="Home / Office"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="accountAddress">Full Address</label>
+                                <textarea
+                                    id="accountAddress"
+                                    rows="3"
+                                    placeholder="Enter your complete address"
+                                    required
+                                ></textarea>
+                            </div>
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="addressCity">City</label>
+                                    <input
+                                        type="text"
+                                        id="addressCity"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="addressPincode">PIN Code</label>
+                                    <input
+                                        type="text"
+                                        id="addressPincode"
+                                        pattern="[0-9]{6}"
+                                        maxlength="6"
+                                        required
+                                    >
+                                </div>
+
+                            </div>
+
+                            <button type="submit" class="save-profile-btn">
+                                SAVE ADDRESS
+                            </button>
+
+                            <button type="button" id="cancelAddressButton">
+                                CANCEL
+                            </button>
+
+                        </form>
+
+                    </section>
+
+                    <!-- ACCOUNT SETTINGS -->
+                    <section class="account-card" id="settings">
+
+                        <div class="account-section-heading">
+
+                            <div>
+                                <p>PREFERENCES</p>
+                                <h2>Account Settings</h2>
+                            </div>
+
+                        </div>
+
+                        <div class="settings-item">
+
+                            <div>
+                                <h3>Email Updates</h3>
+                                <p>Receive updates about your orders and offers.</p>
+                            </div>
+
+                            <input type="checkbox" id="emailUpdates">
+
+                        </div>
+
+                        <div class="settings-item">
+
+                            <div>
+                                <h3>Fashion Newsletters</h3>
+                                <p>Receive AVORA fashion news and collections.</p>
+                            </div>
+
+                            <input type="checkbox" id="fashionNewsletter">
+
+                        </div>
+
+                        <p id="settingsMessage" aria-live="polite"></p>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>AVORA</h2>
+                <p>Luxury Fashion – Women's & Men's Collection</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="../index.html">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="lookbook.html">Lookbook</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Customer Care</h3>
+                <a href="contact.html">Contact Us</a>
+                <a href="size-guide.html">Size Guide</a>
+                <a href="orders.html">My Orders</a>
+                <a href="account.html">My Account</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Follow AVORA</h3>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 AVORA. All Rights Reserved.</p>
+            <p>Designed & Developed by Nikita</p>
+        </div>
+
+    </footer>
+
+    <!-- THANK YOU POPUP -->
+    <div class="thank-you-popup" id="thankYouPopup">
+
+        <div class="thank-you-content">
+
+            <button id="closeThankYou" aria-label="Close popup">×</button>
+
+            <h2>Thank You for Exploring AVORA</h2>
+
+            <p>Experience the beauty of luxury fashion.</p>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/wishlist.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

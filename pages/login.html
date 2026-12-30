@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Login to your AVORA account and enjoy a luxury fashion shopping experience.">
+
+    <title>Login | AVORA</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+
+<body class="login-page">
+
+    <!-- WELCOME ANIMATION -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-content">
+            <h1>AVORA</h1>
+            <p>Welcome to the World of Luxury</p>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">AVORA</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="men.html">Men</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="wishlist.html" aria-label="Wishlist">♡</a>
+                <a href="cart.html" aria-label="Shopping cart">🛍</a>
+                <a href="login.html" aria-label="Login">👤</a>
+
+                <button id="themeToggle" aria-label="Toggle theme">
+                    ◐
+                </button>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- LOGIN SECTION -->
+        <section class="auth-section">
+
+            <div class="auth-background">
+
+                <div class="auth-container">
+
+                    <!-- LOGIN BRAND -->
+                    <div class="auth-brand">
+                        <h1>AVORA</h1>
+                        <p>THE ART OF LUXURY FASHION</p>
+                    </div>
+
+                    <!-- LOGIN FORM -->
+                    <div class="auth-form-container">
+
+                        <div class="auth-heading">
+
+                            <p>WELCOME BACK</p>
+
+                            <h2>Login to Your Account</h2>
+
+                            <span>
+                                Sign in and continue your luxury fashion journey.
+                            </span>
+
+                        </div>
+
+                        <form id="loginForm" class="auth-form">
+
+                            <!-- EMAIL -->
+                            <div class="form-group">
+
+                                <label for="loginEmail">Email Address *</label>
+
+                                <input
+                                    type="email"
+                                    id="loginEmail"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                            </div>
+
+                            <!-- PASSWORD -->
+                            <div class="form-group">
+
+                                <label for="loginPassword">Password *</label>
+
+                                <div class="password-input">
+
+                                    <input
+                                        type="password"
+                                        id="loginPassword"
+                                        name="password"
+                                        placeholder="Enter your password"
+                                        autocomplete="current-password"
+                                        required
+                                    >
+
+                                    <button
+                                        type="button"
+                                        class="toggle-password"
+                                        id="toggleLoginPassword"
+                                        aria-label="Show password"
+                                    >
+                                        Show
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <!-- REMEMBER AND FORGOT -->
+                            <div class="auth-options">
+
+                                <label class="remember-me">
+
+                                    <input type="checkbox" id="rememberMe">
+
+                                    <span>Remember Me</span>
+
+                                </label>
+
+                                <a href="forgot-password.html">
+                                    Forgot Password?
+                                </a>
+
+                            </div>
+
+                            <!-- LOGIN BUTTON -->
+                            <button type="submit" class="auth-submit-btn">
+                                LOGIN
+                            </button>
+
+                            <p
+                                class="auth-message"
+                                id="loginMessage"
+                                aria-live="polite"
+                            ></p>
+
+                        </form>
+
+                        <!-- SIGNUP LINK -->
+                        <div class="auth-switch">
+
+                            <p>
+                                Don't have an account?
+                                <a href="signup.html">Create Account</a>
+                            </p>
+
+                        </div>
+
+                        <!-- SOCIAL LOGIN AREA -->
+                        <div class="social-login">
+
+                            <div class="social-divider">
+                                <span>OR</span>
+                            </div>
+
+                            <p>Continue your AVORA experience.</p>
+
+                            <a href="signup.html" class="guest-shopping-link">
+                                Create a New Account
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>AVORA</h2>
+                <p>Luxury Fashion – Women's & Men's Collection</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="../index.html">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="lookbook.html">Lookbook</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Customer Care</h3>
+                <a href="contact.html">Contact Us</a>
+                <a href="size-guide.html">Size Guide</a>
+                <a href="orders.html">My Orders</a>
+                <a href="account.html">My Account</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Follow AVORA</h3>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 AVORA. All Rights Reserved.</p>
+
+            <p>Designed & Developed by Nikita</p>
+
+        </div>
+
+    </footer>
+
+    <!-- THANK YOU POPUP -->
+    <div class="thank-you-popup" id="thankYouPopup">
+
+        <div class="thank-you-content">
+
+            <button id="closeThankYou" aria-label="Close popup">×</button>
+
+            <h2>Thank You for Exploring AVORA</h2>
+
+            <p>Experience the beauty of luxury fashion.</p>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/wishlist.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

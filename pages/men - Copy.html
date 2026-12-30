@@ -1,0 +1,649 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore AVORA men's luxury fashion collection featuring premium shirts, trousers, suits, jackets and casual wear.">
+
+    <meta name="author" content="Nikita">
+
+    <title>Men's Collection | AVORA Luxury Fashion</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         SECTION 1: HEADER & NAVIGATION
+    ====================================== -->
+
+    <header class="site-header" id="siteHeader">
+
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">AVORA</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="men.html" class="active">Men</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <a href="login.html" aria-label="Account">Account</a>
+
+                <a href="wishlist.html" aria-label="Wishlist">♡</a>
+
+                <a href="cart.html" aria-label="Shopping Bag">
+                    Bag <span id="cartCount">0</span>
+                </a>
+
+                <button id="themeToggle" class="theme-toggle"
+                        aria-label="Change theme">
+                    ☾
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================
+             SECTION 2: MEN'S HERO BANNER
+        ====================================== -->
+
+        <section class="collection-hero men-hero">
+
+            <div class="collection-hero-content">
+
+                <p class="section-subtitle">
+                    THE ART OF MODERN STYLE
+                </p>
+
+                <h1>Men's Collection</h1>
+
+                <p>
+                    Refined essentials, contemporary silhouettes
+                    and timeless fashion for the modern gentleman.
+                </p>
+
+                <a href="#menProducts" class="btn btn-primary">
+                    Explore Collection
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SECTION 3: INTRODUCTION
+        ====================================== -->
+
+        <section class="collection-intro section-padding">
+
+            <p class="section-subtitle">AVORA MEN</p>
+
+            <h2>Confidence In Every Detail</h2>
+
+            <p>
+                Discover a refined selection of men's fashion,
+                combining effortless comfort, sophisticated design
+                and contemporary elegance.
+            </p>
+
+        </section>
+
+        <!-- =====================================
+             SECTION 5: MEN'S PRODUCTS
+        ====================================== -->
+
+        <section class="products-section section-padding"
+                 id="menProducts">
+
+            <div class="section-heading">
+
+                <p class="section-subtitle">CURATED FOR YOU</p>
+
+                <h2>Discover Men's Collection</h2>
+
+                <p>
+                    Find your signature look with AVORA.
+                </p>
+
+            </div>
+
+
+            <!-- CATEGORY FILTERS -->
+
+            <div class="product-toolbar">
+
+                <div class="product-filters">
+
+                    <button class="filter-btn active" data-filter="all">
+                        All
+                    </button>
+
+                    <button class="filter-btn" data-filter="shirts">
+                        Shirts
+                    </button>
+
+                    <button class="filter-btn" data-filter="tshirts">
+                        T-Shirts
+                    </button>
+
+                    <button class="filter-btn" data-filter="trousers">
+                        Trousers
+                    </button>
+
+                    <button class="filter-btn" data-filter="jackets">
+                        Jackets
+                    </button>
+
+                    <button class="filter-btn" data-filter="suits">
+                        Suits
+                    </button>
+
+                    <button class="filter-btn" data-filter="casual">
+                        Casual
+                    </button>
+
+                </div>
+
+                <select id="sortProducts" aria-label="Sort products">
+
+                    <option value="default">Sort By</option>
+
+                    <option value="low-high">
+                        Price: Low to High
+                    </option>
+
+                    <option value="high-low">
+                        Price: High to Low
+                    </option>
+
+                    <option value="name">
+                        Name: A to Z
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+
+            <div class="product-grid" id="menProductGrid">
+
+
+                <!-- PRODUCT 1: SHIRT -->
+
+                <article class="product-card"
+                    data-category="shirts"
+                    data-price="1899"
+                    data-name="Classic Premium Shirt">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">New Arrival</span>
+
+                        <img
+                            src="https://framerusercontent.com/images/95rDo6wSgpUatsN4qL5AKlNk.png"
+                            alt="Classic premium men's shirt"
+                            loading="lazy">
+
+                        <button class="wishlist-btn"
+                                aria-label="Add to wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">SHIRTS</p>
+
+                        <h3>Classic Premium Shirt</h3>
+
+                        <p class="product-price">₹1,899</p>
+
+                        <a href="product.html?id=men-01"
+                           class="product-link">
+                            View Product
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2: T-SHIRT -->
+
+                <article class="product-card"
+                    data-category="tshirts"
+                    data-price="999"
+                    data-name="Essential Everyday T-Shirt">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">New Arrival</span>
+
+                        <img
+                            src="https://ca.frankandoak.com/cdn/shop/files/1120909-002.01_0a3b7bcb-5672-40bd-a1ef-74aaba58c24f_800x.jpg?v=1722533716"
+                            alt="Essential men's t-shirt"
+                            loading="lazy">
+
+                        <button class="wishlist-btn"
+                                aria-label="Add to wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">T-SHIRTS</p>
+
+                        <h3>Essential Everyday T-Shirt</h3>
+
+                        <p class="product-price">₹999</p>
+
+                        <a href="product.html?id=men-02"
+                           class="product-link">
+                            View Product
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3: TROUSERS -->
+
+                <article class="product-card"
+                    data-category="trousers"
+                    data-price="2199"
+                    data-name="Modern Tailored Trousers">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=85"
+                            alt="Modern tailored men's trousers"
+                            loading="lazy">
+
+                        <button class="wishlist-btn"
+                                aria-label="Add to wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">TROUSERS</p>
+
+                        <h3>Modern Tailored Trousers</h3>
+
+                        <p class="product-price">₹2,199</p>
+
+                        <a href="product.html?id=men-03"
+                           class="product-link">
+                            View Product
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4: JACKET -->
+
+                <article class="product-card"
+                    data-category="jackets"
+                    data-price="3299"
+                    data-name="Urban Luxury Jacket">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">Bestseller</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=85"
+                            alt="Urban luxury men's jacket"
+                            loading="lazy">
+
+                        <button class="wishlist-btn"
+                                aria-label="Add to wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">JACKETS</p>
+
+                        <h3>Urban Luxury Jacket</h3>
+
+                        <p class="product-price">₹3,299</p>
+
+                        <a href="product.html?id=men-04"
+                           class="product-link">
+                            View Product
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 5: SUIT -->
+
+                <article class="product-card"
+                    data-category="suits"
+                    data-price="5999"
+                    data-name="Signature Formal Suit">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">Premium</span>
+
+                        <img src="https://i.etsystatic.com/60767358/r/il/b7f3a4/7010889750/il_1080xN.7010889750_5w4b.jpg"
+                            alt="Signature formal men's suit"
+                            loading="lazy">
+
+                        <button class="wishlist-btn"
+                                aria-label="Add to wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">SUITS</p>
+
+                        <h3>Signature Formal Suit</h3>
+
+                        <p class="product-price">₹5,999</p>
+
+                        <a href="product.html?id=men-05"
+                           class="product-link">
+                            View Product
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 6: CASUAL -->
+
+                <article class="product-card"
+                    data-category="casual"
+                    data-price="2499"
+                    data-name="Contemporary Casual Outfit">
+
+                    <div class="product-image">
+
+                        <img src="https://goodlifeclothing.com/cdn/shop/files/glf24ezsj_olive_night_1_9f04eb02-15cc-4998-9387-4cfaf0c27e07.jpg?v=1740196200&width=1000"
+                            alt="Contemporary casual men's fashion"
+                            loading="lazy">
+
+                        <button class="wishlist-btn"
+                                aria-label="Add to wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">CASUAL WEAR</p>
+
+                        <h3>Contemporary Casual Outfit</h3>
+
+                        <p class="product-price">₹2,499</p>
+
+                        <a href="product.html?id=men-06"
+                           class="product-link">
+                            View Product
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+            <p id="noProductsMessage" hidden>
+                No products found in this category.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             SECTION 6: STYLE FINDER
+        ====================================== -->
+
+        <section class="style-finder-section section-padding">
+
+            <div class="style-finder-content">
+
+                <p class="section-subtitle">DRESS FOR EVERY MOMENT</p>
+
+                <h2>Define Your Signature Style</h2>
+
+                <p>
+                    From relaxed everyday looks to sophisticated
+                    formal outfits, discover a style that speaks for you.
+                </p>
+
+                <div class="style-finder-links">
+
+                    <a href="#casual">Casual Wear</a>
+
+                    <a href="#suits">Formal Wear</a>
+
+                    <a href="#jackets">Modern Street Style</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             SECTION 8: WHY AVORA MEN
+        ====================================== -->
+
+        <section class="benefits-section section-padding">
+
+            <div class="section-heading">
+
+                <p class="section-subtitle">THE AVORA EXPERIENCE</p>
+
+                <h2>Made For Modern Gentlemen</h2>
+
+            </div>
+
+            <div class="benefits-grid">
+
+                <article class="benefit-card">
+                    <span>✧</span>
+                    <h3>Refined Design</h3>
+                    <p>Modern fashion with timeless appeal.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <span>◇</span>
+                    <h3>Versatile Style</h3>
+                    <p>Discover looks for every occasion.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <span>✦</span>
+                    <h3>Premium Selection</h3>
+                    <p>Explore carefully curated collections.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <span>♡</span>
+                    <h3>Express Yourself</h3>
+                    <p>Fashion that celebrates individuality.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+  
+
+    </main>
+
+
+    <!-- =====================================
+         SECTION 10: FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+           
+
+ <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>AVORA</h2>
+                <p>Luxury Fashion – Women's & Men's Collection</p>
+            </div>
+           
+
+            <div class="footer-column">
+
+                <h3>Customer Care</h3>
+
+                <a href="contact.html">Contact Us</a>
+                <a href="size-guide.html">Size Guide</a>
+                <a href="orders.html">My Orders</a>
+                <a href="account.html">My Account</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>My Shopping</h3>
+
+                <a href="cart.html">Shopping Cart</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="compare.html">Compare Products</a>
+                <a href="login.html">Login</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Connect With Us</h3>
+
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+                <a href="https://wa.me/9421344666"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    WhatsApp
+                </a>
+
+                <a href="contact.html">
+                    Contact AVORA
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                Designed &amp; Developed by Nikita
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================
+         SECTION 11: THANK YOU POPUP
+    ====================================== -->
+
+    <div class="thank-you-popup" id="thankYouPopup" hidden>
+
+        <div class="thank-you-content">
+
+            <button class="popup-close" id="closeThankYou"
+                    aria-label="Close popup">
+                &times;
+            </button>
+
+            <span>✧</span>
+
+            <h2>Thank You</h2>
+
+            <p>Thank You for Exploring AVORA.</p>
+
+            <p>Discover Luxury. Express Yourself.</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         JAVASCRIPT FILE CONNECTIONS
+    ====================================== -->
+
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/wishlist.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

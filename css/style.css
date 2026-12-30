@@ -1,0 +1,2567 @@
+
+/* =====================================
+   AVORA - LUXURY FASHION WEBSITE
+   MAIN STYLE CSS
+===================================== */
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* ROOT VARIABLES */
+:root {
+    --black: #101010;
+    --dark-black: #080808;
+    --gold: #C6A15B;
+    --gold-light: #E4C98B;
+    --white: #FFFFFF;
+    --grey: #D9D9D9;
+    --soft-grey: #F1F1F1;
+
+    --heading-font: 'Playfair Display', serif;
+    --logo-font: 'Cormorant Garamond', serif;
+    --body-font: 'Montserrat', sans-serif;
+
+    --transition: all 0.4s ease;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--white);
+    background-color: var(--black);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* COMMON CONTAINER */
+.container {
+    width: min(1200px, 90%);
+    margin: auto;
+}
+
+/* HEADINGS */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--heading-font);
+    line-height: 1.2;
+}
+
+p {
+    color: var(--grey);
+}
+
+/* SECTION */
+section {
+    padding: 80px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 48px);
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    display: block;
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+/* HEADER */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+    transition: var(--transition);
+}
+
+.site-header.scrolled {
+    background: rgba(8, 8, 8, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(198, 161, 91, 0.25);
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1400px;
+    min-height: 85px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-family: var(--logo-font);
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a,
+.nav-actions a {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-actions a:hover {
+    color: var(--gold);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-actions button {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 8px 12px;
+    border-radius: 50%;
+}
+
+/* HAMBURGER */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    background: transparent;
+    border: none;
+}
+
+.hamburger span {
+    width: 26px;
+    height: 2px;
+    background: var(--gold);
+    transition: var(--transition);
+}
+
+/* BUTTONS */
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 28px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--dark-black);
+    border: 1px solid var(--gold);
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: var(--gold);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--gold);
+}
+
+.btn-secondary:hover {
+    background: var(--gold);
+    color: var(--dark-black);
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+    padding: 120px 5% 20px;
+    font-size: 12px;
+    color: var(--grey);
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.breadcrumb a:hover {
+    color: var(--gold);
+}
+
+/* PRODUCT CARDS */
+.product-card {
+    background: var(--soft-grey);
+    color: var(--black);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    color: #555;
+    font-size: 13px;
+}
+
+.product-price {
+    color: #98743A;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* FORMS */
+.auth-section {
+    min-height: 75vh;
+    padding: 150px 20px 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-container {
+    width: min(480px, 100%);
+    padding: 45px;
+    background: rgba(15, 15, 15, 0.92);
+    border: 1px solid rgba(198, 161, 91, 0.4);
+}
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-heading h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.auth-heading p {
+    font-size: 13px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 9px;
+    color: var(--gold-light);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    background: #1D1D1D;
+    color: var(--white);
+    border: 1px solid #444;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);
+}
+
+.auth-container .btn-primary {
+    width: 100%;
+    text-align: center;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.auth-footer a {
+    color: var(--gold);
+}
+
+/* FOOTER */
+.site-footer {
+    padding: 55px 5%;
+    text-align: center;
+    background: var(--dark-black);
+    border-top: 1px solid rgba(198, 161, 91, 0.25);
+}
+
+.footer-content h2 {
+    font-family: var(--logo-font);
+    color: var(--gold);
+    font-size: 42px;
+    letter-spacing: 5px;
+    margin-bottom: 12px;
+}
+
+.footer-content p {
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+/* THANK YOU POPUP */
+.thank-you-popup {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 2000;
+    padding: 18px 25px;
+    background: var(--gold);
+    color: var(--dark-black);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: var(--transition);
+}
+
+.thank-you-popup.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* WELCOME SCREEN */
+.welcome-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: var(--dark-black);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.welcome-screen h1 {
+    font-family: var(--logo-font);
+    font-size: clamp(55px, 10vw, 100px);
+    letter-spacing: 12px;
+    color: var(--gold);
+}
+
+.welcome-screen p {
+    letter-spacing: 3px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.welcome-screen.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* LIGHT THEME */
+body.light-theme {
+    --black: #F4F0E9;
+    --dark-black: #EAE4DA;
+    --white: #171717;
+    --grey: #555555;
+    --soft-grey: #FFFFFF;
+
+    background: var(--black);
+    color: var(--white);
+}
+
+body.light-theme .site-footer {
+    background: var(--dark-black);
+}
+
+body.light-theme .auth-container {
+    background: rgba(255, 255, 255, 0.94);
+}
+
+body.light-theme .form-group input,
+body.light-theme .form-group textarea,
+body.light-theme .form-group select {
+    background: #FFFFFF;
+    color: #171717;
+    border-color: #C9C1B5;
+}
+
+/* SELECTION */
+::selection {
+    background: var(--gold);
+    color: var(--dark-black);
+}
+
+/* =====================================
+   AVORA - COMMON MODEL BACKGROUND
+===================================== */
+
+body {
+    background-image:
+        linear-gradient(
+            rgba(8, 8, 8, 0.58),
+            rgba(8, 8, 8, 0.72)
+        ),
+        url("../assets/Model.png");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #080808;
+}
+
+/* Keep page content above the background */
+main,
+section {
+    position: relative;
+    z-index: 1;
+}
+
+/* Mobile background adjustment */
+@media screen and (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+        background-position: center top;
+    }
+}
+
+/* =====================================
+   AVORA - GLOBAL LAYOUT CORRECTION
+===================================== */
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevent horizontal page shifting */
+main {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+section {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Keep content properly aligned */
+.container {
+    width: min(1200px, 92%);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =====================================
+   AVORA - COLLECTION PAGE LAYOUT FIX
+===================================== */
+
+.collection-hero,
+.women-hero,
+.men-hero {
+    min-height: 420px;
+    padding: 110px 7% 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.collection-hero h1,
+.women-hero h1,
+.men-hero h1 {
+    font-size: clamp(38px, 5vw, 64px);
+    margin: 12px 0;
+    line-height: 1.15;
+}
+
+.collection-hero p,
+.women-hero p,
+.men-hero p {
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.collection-hero a,
+.women-hero a,
+.men-hero a {
+    margin-top: 20px;
+}
+
+.category-section,
+.categories-section {
+    padding: 65px 5%;
+}
+
+.category-section h2,
+.categories-section h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.category-grid,
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.category-grid img,
+.categories-grid img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .collection-hero,
+    .women-hero,
+    .men-hero {
+        min-height: 380px;
+        padding: 100px 6% 60px;
+    }
+
+    .category-grid,
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .category-grid img,
+    .categories-grid img {
+        height: 230px;
+    }
+}
+
+/* WOMEN COLLECTION INTRO - ALIGNMENT FIX */
+.collection-intro {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 30px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.collection-intro .section-eyebrow {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.collection-intro h2 {
+    text-align: center;
+    margin: 0 auto 15px;
+}
+
+.collection-intro p {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.7;
+}
+
+/* WOMEN INTRO SPACING POLISH */
+.collection-intro {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.collection-intro h2 {
+    font-size: clamp(26px, 3vw, 36px);
+    margin-bottom: 10px;
+}
+
+.collection-intro p {
+    font-size: 15px;
+}
+/* AVORA - Women's Category Images: Size Adjustment */
+
+.women-categories .category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.women-categories .category-card {
+    height: 280px;
+    overflow: hidden;
+    position: relative;
+}
+
+.women-categories .category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .women-categories .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .women-categories .category-card {
+        height: 220px;
+    }
+}
+/* AVORA WOMEN PRODUCT GRID FIX */
+
+#womenProducts .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+#womenProducts .product-card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+#womenProducts .product-image {
+    width: 100%;
+    height: 360px;
+    overflow: hidden;
+}
+
+#womenProducts .product-image {
+    width: 100%;
+    height: 360px;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+#womenProducts .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+#womenProducts .product-info {
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+    #womenProducts .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #womenProducts .product-image {
+        height: 230px;
+    }
+}
+/* AVORA - Women's Filter Buttons */
+
+#womenProducts .filter-btn,
+#womenProducts .category-filter button {
+    background: #080808;
+    color: #d6b36a;
+    border: 1px solid #d6b36a;
+    padding: 11px 20px;
+    margin: 5px;
+    border-radius: 2px;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#womenProducts .filter-btn:hover,
+#womenProducts .category-filter button:hover {
+    background: #d6b36a;
+    color: #080808;
+}
+/* AVORA - Premium Product Labels */
+
+#womenProducts .product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    background: #d6b36a;
+    color: #080808;
+    padding: 8px 14px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: none;
+}
+
+#womenProducts .product-image {
+    position: relative;
+}
+/* AVORA - Women's Product Image Fix */
+#womenProducts .product-card {
+    overflow: hidden;
+}
+
+#womenProducts .product-image {
+    width: 100%;
+    height: 360px;
+    overflow: hidden;
+    position: relative;
+    background: #e8e5e0;
+}
+
+#womenProducts .product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+    object-fit: cover !important;
+    object-position: center center;
+}
+
+@media (max-width: 768px) {
+    #womenProducts .product-image {
+        height: 260px;
+    }
+}
+
+@media (max-width: 480px) {
+    #womenProducts .product-image {
+        height: 220px;
+    }
+}
+
+/* =================================
+   AVORA - FULL WEBSITE BACKGROUND
+================================= */
+
+html {
+    min-height: 100%;
+    background-color: #15130f;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-image:
+        linear-gradient(
+            rgba(10, 10, 10, 0.48),
+            rgba(10, 10, 10, 0.58)
+        ),
+        url("../assets/Model.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #15130f;
+}
+
+/* Keep page sections transparent */
+.page-wrapper,
+main,
+section {
+    background-color: transparent;
+}
+
+/* Product cards remain readable */
+.product-card {
+    background-color: rgba(245, 245, 245, 0.96);
+}
+
+/* Mobile background adjustment */
+@media (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+        background-position: center top;
+        background-size: cover;
+    }
+}
+/* AVORA - Full Page Background Image Fix */
+body {
+   background-position: center 20% !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+/* Keep page content above the background */
+.page-wrapper {
+    position: relative;
+    background: transparent !important;
+}
+/* AVORA MEN PRODUCT GRID - SAME AS WOMEN */
+
+#menProductGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+#menProductGrid .product-card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+#menProductGrid .product-image {
+    width: 100%;
+    height: 360px;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+#menProductGrid .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+#menProductGrid .product-info {
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+    #menProductGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #menProductGrid .product-image {
+        height: 230px;
+    }
+}
+
+/* =====================================
+   AVORA PREMIUM HOME PAGE DESIGN
+===================================== */
+
+#home.hero-section {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    padding: 130px 25px 100px;
+    background: transparent !important;
+}
+
+#home .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.48),
+        rgba(0, 0, 0, 0.30),
+        rgba(0, 0, 0, 0.62)
+    );
+    z-index: 0;
+}
+
+#home .hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    color: #ffffff;
+}
+
+#home .hero-subtitle {
+    color: #d6b56d;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+#home .hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 10vw, 120px);
+    font-weight: 600;
+    letter-spacing: 12px;
+    line-height: 1;
+    color: #e2c27b;
+    margin: 0 0 12px;
+}
+
+#home .hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 42px);
+    font-weight: 500;
+    color: #ffffff;
+    margin: 0 0 20px;
+}
+
+#home .hero-description {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #f2f0ec;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+#home .hero-content .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 175px;
+    padding: 15px 25px;
+    margin: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: uppercase;
+    border: 1px solid #d6b56d;
+    transition: all 0.3s ease;
+}
+
+#home .hero-content .btn-primary {
+    background: #d6b56d;
+    color: #17130d;
+}
+
+#home .hero-content .btn:hover {
+    background: #ffffff;
+    color: #17130d;
+    border-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+#home .hero-content .btn-secondary {
+    background: transparent;
+    color: #ffffff;
+}
+
+#home .hero-content .btn-secondary:hover {
+    background: #d6b56d;
+    color: #17130d;
+    border-color: #d6b56d;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    #home.hero-section {
+        min-height: 90vh;
+        padding: 110px 18px 80px;
+    }
+
+    #home .hero-content h1 {
+        font-size: 65px;
+        letter-spacing: 7px;
+    }
+
+    #home .hero-content h2 {
+        font-size: 27px;
+    }
+
+    #home .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    #home .hero-description {
+        font-size: 12px;
+        padding: 0 8px;
+    }
+
+    #home .hero-content .btn {
+        min-width: 150px;
+        padding: 13px 18px;
+        font-size: 10px;
+    }
+}
+
+/* =====================================
+   AVORA HOME - FEATURED PRODUCTS
+===================================== */
+
+.featured-section {
+    width: 100%;
+    padding: 90px 5%;
+    background: transparent !important;
+    overflow: hidden;
+}
+
+.featured-section .product-carousel-wrapper {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 25px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 15px 5px 30px;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #c5a45d #222;
+}
+
+.featured-section .product-card {
+    flex: 0 0 280px;
+    min-width: 280px;
+    max-width: 280px;
+    background: #f4f1eb !important;
+    color: #17130d;
+    border: 1px solid rgba(197, 164, 93, 0.35);
+    border-radius: 3px;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.featured-section .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.featured-section .product-image {
+    display: block;
+    width: 100%;
+    height: 350px;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    position: relative;
+}
+
+.featured-section .product-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 7px 12px;
+    background: #17130d;
+    color: #d6b56d;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.featured-section .product-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.featured-section .product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: #17130d;
+    margin: 0 0 10px;
+}
+
+.featured-section .product-category {
+    color: #777;
+    font-size: 11px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.featured-section .product-price {
+    color: #a27d35;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.featured-section .add-to-cart {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #17130d;
+    background: #17130d;
+    color: #d6b56d;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.featured-section .add-to-cart:hover {
+    background: #d6b56d;
+    color: #17130d;
+    border-color: #d6b56d;
+}
+
+@media (max-width: 768px) {
+    .featured-section {
+        padding: 55px 15px;
+    }
+
+    .featured-section .product-card {
+        flex-basis: 245px;
+        min-width: 245px;
+        max-width: 245px;
+    }
+
+    .featured-section .product-image {
+        height: 290px;
+    }
+}
+
+/* ===== AVORA HOME PAGE TYPOGRAPHY FIX ===== */
+
+/* Section headings */
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+/* Small gold subtitles */
+.section-subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    line-height: 1.6;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+/* Section descriptions */
+.section-heading p:not(.section-subtitle) {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Collection titles */
+.collection-card h3,
+.collection-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+/* Collection descriptions and links */
+.collection-card p,
+.collection-card a,
+.collection-item p,
+.collection-item a {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Style finder category names */
+.style-card h3,
+.style-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.style-card a,
+.style-item a {
+    font-size: 14px;
+}
+
+/* Mobile text sizes */
+@media (max-width: 768px) {
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .collection-card h3,
+    .collection-item h3,
+    .style-card h3,
+    .style-item h3 {
+        font-size: 19px;
+    }
+
+    .section-heading p:not(.section-subtitle) {
+        font-size: 14px;
+    }
+}
+
+/* AVORA - Remove Black Footer Background */
+
+footer,
+.site-footer,
+.footer-section {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+footer::before,
+footer::after {
+    background: transparent !important;
+}
+
+/* ===== AVORA HOME PAGE FINAL FIX ===== */
+
+/* Remove dark shadow from hero image */
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.08) !important;
+    opacity: 1 !important;
+}
+
+/* Keep navbar transparent while scrolling */
+.site-header,
+.site-header.scrolled,
+.site-header.sticky,
+header.scrolled {
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+
+/* Hero content alignment */
+.hero-content {
+    text-align: center !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+/* Top tagline */
+.hero-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px !important;
+    letter-spacing: 5px;
+    line-height: 1.5;
+    color: #e8c77e;
+    margin: 0;
+}
+
+/* AVORA main logo */
+.hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(75px, 10vw, 125px) !important;
+    font-weight: 600;
+    letter-spacing: 12px;
+    line-height: 1.1;
+    margin: 0;
+    color: #e8c77e;
+}
+
+/* Luxury Fashion heading */
+.hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px) !important;
+    line-height: 1.3;
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Hero description */
+.hero-description {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 5px 0 15px;
+}
+
+/* Mobile adjustment */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 60px !important;
+        letter-spacing: 6px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 11px !important;
+        letter-spacing: 3px;
+    }
+}
+
+/* ===== AVORA HEADER FINAL FIX ===== */
+
+.site-header {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    z-index: 1000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.site-header.scrolled {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.site-header .logo,
+.site-header .logo a {
+    font-family: "Cormorant Garamond", serif !important;
+    font-size: 48px !important;
+    font-weight: 600 !important;
+    letter-spacing: 7px !important;
+    line-height: 1.2 !important;
+    color: #d9b66f !important;
+}
+
+.site-header nav a {
+    font-family: "Montserrat", sans-serif !important;
+    font-size: 14px !important;
+    letter-spacing: 1px !important;
+    color: #ffffff !important;
+}
+
+.site-header nav a:hover {
+    color: #d9b66f !important;
+}
+
+.site-header .header-top,
+.site-header .announcement-bar {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+    .site-header .logo,
+    .site-header .logo a {
+        font-size: 36px !important;
+        letter-spacing: 5px !important;
+    }
+
+    .site-header nav a {
+        font-size: 12px !important;
+    }
+}
+
+/* ===== AVORA PREMIUM HEADER LAYOUT ===== */
+
+.site-header {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    min-height: 125px !important;
+    background: transparent !important;
+    z-index: 1000 !important;
+}
+
+.site-header .header-container {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 30px !important;
+    width: 100% !important;
+    padding: 15px 5% !important;
+    box-sizing: border-box !important;
+}
+
+.site-header .logo {
+    flex-shrink: 0 !important;
+    font-family: "Cormorant Garamond", serif !important;
+    font-size: 48px !important;
+    letter-spacing: 7px !important;
+    line-height: 1 !important;
+    color: #d9b66f !important;
+}
+
+.site-header .main-navigation {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 32px !important;
+    margin-left: auto !important;
+}
+
+.site-header .main-navigation a {
+    font-family: "Montserrat", sans-serif !important;
+    font-size: 14px !important;
+    letter-spacing: 1px !important;
+    white-space: nowrap !important;
+    color: #ffffff !important;
+}
+
+.site-header .header-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 14px !important;
+}
+
+/* Tagline below AVORA logo */
+.announcement-bar {
+    position: absolute !important;
+    top: 78px !important;
+    left: 5% !important;
+    width: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+    z-index: 1001 !important;
+}
+
+.announcement-bar p {
+    margin: 0 !important;
+    font-family: "Montserrat", sans-serif !important;
+    font-size: 11px !important;
+    letter-spacing: 1.2px !important;
+    color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+    .site-header .header-container {
+        gap: 12px !important;
+        padding: 12px 4% !important;
+    }
+
+    .site-header .logo {
+        font-size: 34px !important;
+        letter-spacing: 4px !important;
+    }
+
+    .site-header .main-navigation {
+        gap: 10px !important;
+    }
+
+    .site-header .main-navigation a {
+        font-size: 10px !important;
+    }
+
+    .announcement-bar {
+        top: 65px !important;
+        left: 4% !important;
+    }
+
+    .announcement-bar p {
+        font-size: 9px !important;
+    }
+}
+/* AVORA Contact Form - Remove dark outlines */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    border: 1px solid rgba(212, 175, 55, 0.55) !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #D4AF37 !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* =================================
+   AVORA - PREMIUM CONTACT PAGE
+================================= */
+
+.contact-page .contact-section {
+    padding: 90px 6%;
+    width: 100%;
+}
+
+.contact-page .contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 55px;
+    align-items: start;
+}
+
+/* Contact heading */
+.contact-page .contact-small-heading {
+    color: #d8b66a;
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.contact-page .contact-information > h2,
+.contact-page .contact-information > p {
+    text-align: center;
+}
+
+.contact-page .contact-information > h2 {
+    color: #fff;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 3vw, 42px);
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.contact-page .contact-description {
+    color: #f2eee6;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* Contact detail cards */
+.contact-page .contact-detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px;
+    margin: 15px 0;
+    background: rgba(20, 18, 15, 0.65);
+    border: 1px solid rgba(216, 182, 106, 0.45);
+    border-radius: 8px;
+}
+
+.contact-page .contact-icon {
+    color: #d8b66a;
+    font-size: 24px;
+}
+
+.contact-page .contact-detail-item h3 {
+    color: #e5c477;
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.contact-page .contact-detail-item p,
+.contact-page .contact-detail-item a {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.7;
+    text-decoration: none;
+}
+
+/* Contact form */
+.contact-page .contact-form {
+    padding: 35px;
+    background: rgba(20, 18, 15, 0.72);
+    border: 1px solid rgba(216, 182, 106, 0.5);
+    border-radius: 10px;
+}
+
+.contact-page .contact-form h2 {
+    color: #fff;
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.contact-page .contact-form label {
+    display: block;
+    color: #e5c477;
+    font-size: 14px;
+    margin: 20px 0 9px;
+}
+
+.contact-page .contact-form input,
+.contact-page .contact-form select,
+.contact-page .contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 16px;
+    color: #fff;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(216,182,106,0.55);
+    border-radius: 5px;
+    outline: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+.contact-page .contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contact-page .contact-form input:focus,
+.contact-page .contact-form select:focus,
+.contact-page .contact-form textarea:focus {
+    border-color: #e5c477;
+}
+
+.contact-page .contact-form button {
+    margin: 22px 10px 0 0;
+    padding: 15px 24px;
+    background: #d8b66a;
+    color: #17130d;
+    border: 1px solid #d8b66a;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-page .contact-form button:hover {
+    background: transparent;
+    color: #e5c477;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .contact-page .contact-section {
+        padding: 55px 18px;
+    }
+
+    .contact-page .contact-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-page .contact-form {
+        padding: 22px 16px;
+    }
+
+    .contact-page .contact-form button {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+
+/* AVORA - Women's Collection Layout */
+#womenProducts .product-toolbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    width: 100%;
+    margin: 35px auto 30px;
+}
+
+#womenProducts .filter-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    width: 100%;
+}
+
+#womenProducts .filter-btn {
+    min-width: 125px;
+    padding: 14px 24px;
+    text-align: center;
+}
+
+#womenProducts #sortProducts {
+    width: 220px;
+    padding: 13px 16px;
+    margin-left: auto;
+    align-self: flex-end;
+    background: #171512;
+    color: #f5f0e8;
+    border: 1px solid #c9a45c;
+    border-radius: 3px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+#womenProducts .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    #womenProducts .filter-buttons {
+        gap: 9px;
+    }
+
+    #womenProducts .filter-btn {
+        min-width: 100px;
+        padding: 11px 15px;
+    }
+
+    #womenProducts #sortProducts {
+        align-self: center;
+        margin: 0 auto;
+    }
+
+    #womenProducts .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+/* ==================================
+   AVORA - MOBILE SCREEN FIX
+================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    overflow-x: clip;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+.page-wrapper,
+main,
+section,
+header,
+footer {
+    max-width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+
+    .page-wrapper,
+    main,
+    section {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .hero,
+    .hero-section,
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero img,
+    .hero-section img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+
+    .product-card {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .site-header,
+    .header-container {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* ==========================================
+   AVORA - FINAL MOBILE RESPONSIVE OVERRIDE
+   ========================================== */
+
+html {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    overflow-x: hidden !important;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+@media only screen and (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .page-wrapper,
+    main,
+    section,
+    header,
+    footer {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* Hero */
+    .hero,
+    .hero-section {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    .hero h1,
+    .hero-section h1 {
+        font-size: clamp(34px, 9vw, 52px) !important;
+        line-height: 1.15 !important;
+        overflow-wrap: anywhere;
+    }
+
+    .hero p,
+    .hero-section p {
+        font-size: 14px !important;
+        line-height: 1.7 !important;
+    }
+
+    /* Navigation */
+    .site-header,
+    .header-container,
+    .navbar {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* Collection cards */
+    .collection-grid,
+    .collections-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+        width: 100% !important;
+    }
+
+    .collection-card {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .collection-card img {
+        width: 100% !important;
+        height: 180px !important;
+        object-fit: cover !important;
+    }
+
+    /* Products */
+    .product-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+        width: 100% !important;
+    }
+
+    .product-card {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .product-image {
+        width: 100% !important;
+        height: 200px !important;
+    }
+
+    .product-image img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+
+    /* Text and forms */
+    h1, h2, h3, p {
+        overflow-wrap: break-word;
+    }
+
+    input,
+    select,
+    textarea {
+        max-width: 100% !important;
+    }
+
+    /* Footer */
+    footer {
+        overflow-wrap: anywhere;
+    }
+}
+
+/* Small iPhone screens */
+@media only screen and (max-width: 390px) {
+    .collection-card img {
+        height: 155px !important;
+    }
+
+    .product-image {
+        height: 175px !important;
+    }
+}
+/* AVORA - Mobile Background Adjustment */
+
+@media screen and (max-width: 768px) {
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    body {
+        background-size: 100% auto !important;
+        background-position: center top !important;
+        background-repeat: no-repeat !important;
+        background-attachment: scroll !important;
+    }
+}
+/* AVORA - FIXED MOBILE BACKGROUND */
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    background: #100f0d !important;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 10, 10, 0.48),
+            rgba(10, 10, 10, 0.58)
+        ),
+        url("../assets/Model.png");
+
+    background-size: 120% auto;
+    background-position: center 15%;
+    background-repeat: no-repeat;
+}
+
+/* Prevent mobile content overflow */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 120%;
+}
+
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: clip;
+    }
+
+    section,
+    main,
+    .page-wrapper {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    h1, h2, h3, p {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+
+    p {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+/* AVORA - Soft Grey Product Cards */
+
+.product-card {
+    background-color: #D9D9D9 !important;
+}
+
+.product-card .product-info {
+    background-color: #D9D9D9 !important;
+}
+/* =====================================
+   AVORA - STYLE FINDER CENTER ALIGNMENT
+===================================== */
+
+.style-finder,
+.style-finder-section,
+#styleFinder {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+}
+
+.style-finder h1,
+.style-finder h2,
+.style-finder h3,
+.style-finder p,
+.style-finder-section h1,
+.style-finder-section h2,
+.style-finder-section h3,
+.style-finder-section p,
+#styleFinder h1,
+#styleFinder h2,
+#styleFinder h3,
+#styleFinder p {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.style-finder .container,
+.style-finder-section .container,
+#styleFinder .container {
+    width: 100% !important;
+    max-width: 900px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+}
+
+@media screen and (max-width: 768px) {
+    .style-finder,
+    .style-finder-section,
+    #styleFinder {
+        padding: 55px 18px !important;
+    }
+}
+/* AVORA - Remove Horizontal Scrollbar */
+
+html,
+body {
+    overflow-x: hidden !important;
+    scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        overflow-x: hidden !important;
+    }
+}
+/* ==================================
+   AVORA - TEXT VISIBILITY FIX
+   Desktop + Mobile
+================================== */
+
+/* Why Choose AVORA */
+#whyChoose,
+.why-choose,
+.why-choose-section {
+    color: #ffffff !important;
+}
+
+#whyChoose h2,
+.why-choose h2,
+.why-choose-section h2 {
+    color: #d9b66f !important;
+}
+
+#whyChoose h3,
+.why-choose h3,
+.why-choose-section h3 {
+    color: #ffffff !important;
+}
+
+#whyChoose p,
+.why-choose p,
+.why-choose-section p {
+    color: #f5f0e6 !important;
+}
+
+/* Instagram Section */
+.instagram-section h2,
+.instagram-section h3 {
+    color: #d9b66f !important;
+}
+
+.instagram-section p {
+    color: #ffffff !important;
+}
+
+/* Common text visibility */
+.why-choose-section *,
+.instagram-section * {
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.65);
+}
+/* AVORA - FIX MOBILE WELCOME SCREEN */
+
+@media screen and (max-width: 768px) {
+
+    .welcome-screen {
+        background: #0B0B0B !important;
+        background-color: #0B0B0B !important;
+        background-image: none !important;
+        color: #FFFFFF !important;
+    }
+
+    .welcome-screen p {
+        color: #FFFFFF !important;
+    }
+
+    .welcome-screen h1 {
+        color: #C8A96E !important;
+    }
+}
+/* AVORA - FIX MOBILE WELCOME SCREEN */
+
+@media screen and (max-width: 768px) {
+
+    .welcome-screen {
+        background: #0B0B0B !important;
+        background-color: #0B0B0B !important;
+        background-image: none !important;
+        color: #FFFFFF !important;
+    }
+
+    .welcome-screen p {
+        color: #FFFFFF !important;
+    }
+
+    .welcome-screen h1 {
+        color: #C8A96E !important;
+    }
+}
+
+/* AVORA - Mobile Text Colour Correction */
+@media screen and (max-width: 768px) {
+
+    /* Section headings */
+    .why-choose-section h2,
+    .philosophy-section h2,
+    .category-section h2,
+    .instagram-section h2,
+    .style-section h2,
+    .section-title {
+        color: #ffffff !important;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75) !important;
+    }
+
+    /* Paragraph text */
+    .why-choose-section p,
+    .philosophy-section p,
+    .category-section p,
+    .instagram-section p,
+    .style-section p,
+    .section-description {
+        color: #f5f0e6 !important;
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85) !important;
+    }
+
+    /* Collection card text */
+    .category-content p,
+    .category-content h3,
+    .category-content span {
+        color: #ffffff !important;
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85) !important;
+    }
+
+    /* Gold decorative headings */
+    .section-subtitle,
+    .eyebrow {
+        color: #d8b66c !important;
+    }
+}
+/* =====================================
+   AVORA - MOBILE ALL SECTIONS FIX
+   ===================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* All section headings */
+    main h1,
+    main h2,
+    main h3,
+    main h4,
+    section h1,
+    section h2,
+    section h3,
+    section h4 {
+        color: #ffffff !important;
+        text-align: center !important;
+        line-height: 1.35 !important;
+        text-shadow: 0 2px 8px rgba(0,0,0,0.65);
+    }
+
+    /* Main headings */
+    main h1,
+    section h1 {
+        font-size: 32px !important;
+    }
+
+    main h2,
+    section h2 {
+        font-size: 27px !important;
+    }
+
+    main h3,
+    section h3 {
+        font-size: 21px !important;
+    }
+
+    /* Paragraph text */
+    main p,
+    section p {
+        color: #f5f0e6 !important;
+        font-size: 16px !important;
+        line-height: 1.8 !important;
+        text-align: center !important;
+        text-shadow: 0 1px 5px rgba(0,0,0,0.7);
+    }
+
+    /* Small gold section labels */
+    main .section-subtitle,
+    section .section-subtitle,
+    main .eyebrow,
+    section .eyebrow {
+        color: #d8b66e !important;
+        text-align: center !important;
+    }
+
+    /* Category cards */
+    .category-content,
+    .category-content h3,
+    .category-content p,
+    .category-content span {
+        color: #ffffff !important;
+        text-align: center !important;
+    }
+
+    /* Style finder and experience sections */
+    .style-card h3,
+    .style-card p,
+    .experience-section h2,
+    .experience-section p {
+        color: #ffffff !important;
+        text-align: center !important;
+    }
+
+    /* All section content alignment */
+    section {
+        text-align: center;
+    }
+
+    /* Footer */
+    footer {
+        background: #0b0b0b !important;
+        color: #ffffff !important;
+        text-align: center !important;
+    }
+
+    footer h2,
+    footer h3,
+    footer p,
+    footer a,
+    footer span {
+        color: #ffffff !important;
+    }
+
+    footer a:hover {
+        color: #d8b66e !important;
+    }
+
+    /* Better spacing */
+    section {
+        padding-left: 18px !important;
+        padding-right: 18px !important;
+    }
+}
+
+/* =====================================
+   AVORA - REMAINING SECTIONS TEXT COLORS
+   ===================================== */
+
+/* Main section headings */
+section h1,
+section h2,
+section h3,
+section h4 {
+    color: #F5F0E6 !important;
+}
+
+/* Section paragraphs */
+section p {
+    color: #F5F0E6 !important;
+}
+
+/* Small headings and labels */
+section .section-subtitle,
+section .eyebrow,
+section .section-label {
+    color: #C8A96E !important;
+}
+
+/* Links inside sections */
+section a {
+    color: #C8A96E;
+}
+
+/* Style Finder */
+.style-finder h2,
+.style-finder h3,
+.style-finder p,
+.style-finder a {
+    color: #F5F0E6 !important;
+}
+
+/* Lookbook */
+.lookbook h1,
+.lookbook h2,
+.lookbook h3,
+.lookbook p,
+.lookbook a {
+    color: #F5F0E6 !important;
+}
+
+/* AVORA Promise */
+section .promise-item h3,
+section .promise-item p {
+    color: #F5F0E6 !important;
+}
+
+/* Instagram section */
+section .instagram h2,
+section .instagram p,
+section .instagram a {
+    color: #F5F0E6 !important;
+}
+
+/* Footer */
+footer h2,
+footer h3,
+footer h4 {
+    color: #C8A96E !important;
+}
+
+footer p,
+footer a,
+footer li {
+    color: #F5F0E6 !important;
+}
+
+/* Smooth colour transition */
+section h1,
+section h2,
+section h3,
+section p,
+section a,
+footer h2,
+footer h3,
+footer p,
+footer a {
+    transition: color 0.3s ease;
+}
+
+/* =================================
+   AVORA - CONTACT PAGE TEXT FIX
+   ================================= */
+
+/* Contact page main paragraphs */
+.contact-page p,
+.contact-section p,
+.contact-hero p,
+.contact-intro p,
+.contact-form-section p {
+    color: #F5F0E6 !important;
+}
+
+/* How Can We Help section */
+.contact-page h1,
+.contact-page h2,
+.contact-section h1,
+.contact-section h2,
+.contact-form-section h1,
+.contact-form-section h2 {
+    color: #F5F0E6 !important;
+}
+
+/* Breadcrumb */
+.breadcrumb,
+.breadcrumb a,
+.breadcrumb span {
+    color: #F5F0E6 !important;
+}
+
+.breadcrumb a:hover {
+    color: #C8A96E !important;
+}
+
+/* Contact page small headings */
+.contact-page .section-subtitle,
+.contact-section .section-subtitle {
+    color: #C8A96E !important;
+}
+
+/* AVORA - GOLDEN CONTACT TEXT */
+
+p,
+.contact-page p,
+.contact-section p,
+.contact-hero p,
+.contact-intro p,
+.contact-form-section p {
+    color: #C8A96E !important;
+}
+
+/* Golden breadcrumb */
+.breadcrumb,
+.breadcrumb a,
+.breadcrumb span {
+    color: #C8A96E !important;
+}
+
+/* AVORA - Mobile Background Full View */
+
+@media screen and (max-width: 768px) {
+    html,
+    body {
+        background-size: 100% 100vh !important;
+        background-position: center top !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+    }
+}
+
